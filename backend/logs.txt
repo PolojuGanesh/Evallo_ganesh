@@ -1,0 +1,4 @@
+[2025-11-23T15:57:25.492Z] User '1' - Logged in
+[2025-11-23T15:57:54.245Z] User '1' - Employee created ID 1
+[2025-11-23T15:58:01.891Z] User '1' - Team created ID 1
+[2025-11-23T15:58:09.868Z] User '1' - Employee 1 added to Team 1
